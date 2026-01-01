@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-zen-maru), sans-serif;
+
+  --color-paper: #000000;
+  --color-primary: #FFD700;
+  --color-accent: #FFFFFF;
+  --color-sky: #87CEEB;
+
+  --animate-bounce-slow: bounce 3s infinite;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-primary);
+}
